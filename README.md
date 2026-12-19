@@ -35,10 +35,10 @@ cd artifactory-lab-students
 | `task02-health` | ![Проверка готовности](assets/images/task02-health.jpg) |
 | `task03-login` | ![Вход в интерфейс, смена пароля](assets/images/task03-login.jpg) |
 | `task04-repo-ui` | ![Создание репозитория в интерфейсе](assets/images/task04-repo-ui.jpg) |
-| `task05-repo-api` | ![Список репозиториев через API](assets/images/task05-repo-ui.jpg) |
+| `task05-repo-api` | ![Список репозиториев через API](assets/images/task05-repo-api.jpg) |
 | `task06-build-app` | ![Приложение и архив](assets/images/task06-build-app.jpg) |
 | `task07-upload` | ![Публикация артефакта](assets/images/task07-upload.jpg) |
-| `task08-ui-artifact` | ![Артефакт в интерфейсе](assets/images/task08-ui-artifact.jpg) |
+| `task08-ui-artifact` | ![Артефакт в интерфейсе](assets/images/task08-artifacts-ui.jpg) |
 | `task09-download` | ![Скачивание](assets/images/task09-download.jpg) |
 | `task10-verify` | ![Проверка целостности (sha256)](assets/images/task10-verify.jpg) |
 | `task11-new-version` | ![Выпуск версии 1.0.1](assets/images/task11-new-version.jpg) |
