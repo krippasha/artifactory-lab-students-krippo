@@ -32,20 +32,20 @@ cd artifactory-lab-students
 | Папка | Тема |
 |---|---|
 | `task01-run` | ![Запуск стенда](assets/images/task01-run.jpg) |
-| `task02-health` | ![Проверка готовности](assets/images/task02-health) |
-| `task03-login` | ![Вход в интерфейс, смена пароля](assets/images/task03-login) |
-| `task04-repo-ui` | ![Создание репозитория в интерфейсе](assets/images/task04-repo-ui) |
-| `task05-repo-api` | ![Список репозиториев через API](assets/images/task05-repo-ui) |
-| `task06-build-app` | ![Приложение и архив](assets/images/task06-build-app) |
-| `task07-upload` | ![Публикация артефакта](assets/images/task07-upload) |
-| `task08-ui-artifact` | ![Артефакт в интерфейсе](assets/images/task08-ui-artifact) |
-| `task09-download` | ![Скачивание](assets/images/task09-download) |
-| `task10-verify` | ![Проверка целостности (sha256)](assets/images/task10-verify) |
-| `task11-new-version` | ![Выпуск версии 1.0.1](assets/images/task11-new-version) |
-| `task12-file-info` | ![Паспорт артефакта через API](assets/images/task12-file-info) |
-| `task13-pipe` | ![Конвейер: достаём sha256](assets/images/task13-pipe) |
-| `task14-checksum` | ![Загрузка с проверкой суммы](assets/images/task14-checksum) |
-| `task15-aql` | ![Поиск по хранилищу (AQL)](assets/images/task15-aql) |
+| `task02-health` | ![Проверка готовности](assets/images/task02-health.jpg) |
+| `task03-login` | ![Вход в интерфейс, смена пароля](assets/images/task03-login.jpg) |
+| `task04-repo-ui` | ![Создание репозитория в интерфейсе](assets/images/task04-repo-ui.jpg) |
+| `task05-repo-api` | ![Список репозиториев через API](assets/images/task05-repo-ui.jpg) |
+| `task06-build-app` | ![Приложение и архив](assets/images/task06-build-app.jpg) |
+| `task07-upload` | ![Публикация артефакта](assets/images/task07-upload.jpg) |
+| `task08-ui-artifact` | ![Артефакт в интерфейсе](assets/images/task08-ui-artifact.jpg) |
+| `task09-download` | ![Скачивание](assets/images/task09-download.jpg) |
+| `task10-verify` | ![Проверка целостности (sha256)](assets/images/task10-verify.jpg) |
+| `task11-new-version` | ![Выпуск версии 1.0.1](assets/images/task11-new-version.jpg) |
+| `task12-file-info` | ![Паспорт артефакта через API](assets/images/task12-file-info.jpg) |
+| `task13-pipe` | ![Конвейер: достаём sha256](assets/images/task13-pipe.jpg) |
+| `task14-checksum` | ![Загрузка с проверкой суммы](assets/images/task14-checksum.jpg) |
+| `task15-aql` | ![Поиск по хранилищу (AQL)](assets/images/task15-aql.jpg) |
 
 **Про-уровень**
 
